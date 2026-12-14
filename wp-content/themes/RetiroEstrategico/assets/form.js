@@ -51,7 +51,7 @@ $(function () {
             }
 
             $.ajax({
-                url: "https://apiv2.clico.com.mx/api/retiro_estrategico/contact",
+                url: "https://apiv3.clico.com.mx/api/retiro_estrategico/contact",
                 type: "POST",
                 data: $.param(formData),
                 success: function (response) {
