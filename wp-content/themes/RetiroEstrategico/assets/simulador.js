@@ -1,6 +1,6 @@
 (function () {
-  const ENDPOINT_73 = "https://apiv2.clico.com.mx/api/retiro_estrategico/simuladorLey73";
-  const ENDPOINT_97 = "https://apiv2.clico.com.mx/api/retiro_estrategico/simuladorLey97";
+  const ENDPOINT_73 = "https://apiv3.clico.com.mx/api/retiro_estrategico/simuladorLey73";
+  const ENDPOINT_97 = "https://apiv3.clico.com.mx/api/retiro_estrategico/simuladorLey97";
 
   const SALARIO73_MIN = 9582;
   const SALARIO73_MAX = 89204;

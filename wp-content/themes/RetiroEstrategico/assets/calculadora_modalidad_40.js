@@ -1,5 +1,5 @@
 (function () {
-  const ENDPOINT_M40 = "https://apiv2.clico.com.mx/api/retiro_estrategico/calculadoraModalidad40";
+  const ENDPOINT_M40 = "https://apiv3.clico.com.mx/api/retiro_estrategico/calculadoraModalidad40";
 
   const SALARIO40_MIN = 315;
   const SALARIO40_MAX = 2932;
